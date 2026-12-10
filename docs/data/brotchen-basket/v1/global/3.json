@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "rulesetVersion": "bb1",
-  "generation": 363,
+  "generation": 364,
   "shard": "3",
-  "generatedAt": "2026-11-20T21:00:08.4862662+00:00",
-  "nextUpdateAt": "2026-11-21T03:00:00+00:00",
+  "generatedAt": "2026-12-10T17:20:29.6050251+00:00",
+  "nextUpdateAt": "2026-12-10T21:00:00+00:00",
   "top50": [
     {
       "rank": 1,
@@ -50,15 +50,15 @@
     },
     {
       "rank": 8,
-      "publicPlayerKey": "63b5b7c3a85137597ec10778c0fac5f0",
-      "displayName": "やにだるま",
-      "bestScore": 180
+      "publicPlayerKey": "9a346e4fe0aac56fa98a06582b0e579b",
+      "displayName": "wakamaru",
+      "bestScore": 188
     },
     {
       "rank": 9,
-      "publicPlayerKey": "9a346e4fe0aac56fa98a06582b0e579b",
-      "displayName": "wakamaru",
-      "bestScore": 174
+      "publicPlayerKey": "63b5b7c3a85137597ec10778c0fac5f0",
+      "displayName": "やにだるま",
+      "bestScore": 180
     },
     {
       "rank": 10,
