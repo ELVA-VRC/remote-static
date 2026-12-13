@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T01:45:19Z",
-  "contentVersion": "20261213014519",
+  "generatedAt": "2026-12-13T05:15:45Z",
+  "contentVersion": "20261213051545",
   "minWorldVersion": "0.0.0",
   "hashVersion": "v1",
   "hashRecipeId": "display-name-udon-stable-v1",
-  "sourceBuildId": "f5f0cf5f8938b09558b487701f45bb2f1d92832b95ae9fbdc47ca5224a9df66e",
+  "sourceBuildId": "d70cb150974707501c1f34b4c2157ddd25cfc713b791f695b38c589a454e85d4",
   "supportersByHash": {
     "u769798356_632225924": {
       "tierId": "tide_keeper",
