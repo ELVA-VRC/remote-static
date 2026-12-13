@@ -1,41 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T17:15:02Z",
-  "contentVersion": "20261210171502",
+  "generatedAt": "2026-12-13T00:27:56Z",
+  "contentVersion": "20261213002756",
   "minWorldVersion": "0.0.0",
   "hashVersion": "v1",
   "hashRecipeId": "display-name-udon-stable-v1",
-  "sourceBuildId": "cefc412e13f90a25b3e21e6ce4374297d406cf7ad26d0d45fcc811e16a363634",
-  "supportersByHash": {
-    "u769798356_632225924": {
-      "tierId": "tide_keeper",
-      "tierRank": 2,
-      "active": true,
-      "status": "active",
-      "expiresAt": "2026-12-13T00:00:00Z",
-      "graceUntil": null,
-      "flags": [],
-      "displayStyleId": "keeper_gold",
-      "boardVisible": false,
-      "supporterEffectsEnabled": true,
-      "oneTimeThanksActive": false,
-      "oneTimeThanksUntil": null,
-      "oneTimeThanksUntilUnixSeconds": null
-    },
-    "u134282776_196336480": {
-      "tierId": "tide_archivist",
-      "tierRank": 3,
-      "active": true,
-      "status": "active",
-      "expiresAt": "2026-12-13T00:00:00Z",
-      "graceUntil": null,
-      "flags": [],
-      "displayStyleId": "archive_violet",
-      "boardVisible": true,
-      "supporterEffectsEnabled": true,
-      "oneTimeThanksActive": false,
-      "oneTimeThanksUntil": null,
-      "oneTimeThanksUntilUnixSeconds": null
-    }
-  }
+  "sourceBuildId": "755089fc060a096a14e9edc52b74a67394c5cd27679e6d359946f31a157ddce5",
+  "supportersByHash": {}
 }
