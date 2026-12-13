@@ -1,10 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T00:27:56Z",
-  "contentVersion": "20261213002756",
+  "generatedAt": "2026-12-13T00:59:29Z",
+  "contentVersion": "20261213005929",
   "minWorldVersion": "0.0.0",
   "hashVersion": "v1",
   "hashRecipeId": "display-name-udon-stable-v1",
-  "sourceBuildId": "755089fc060a096a14e9edc52b74a67394c5cd27679e6d359946f31a157ddce5",
-  "supportersByHash": {}
+  "sourceBuildId": "5685f6b692e3e7c2e5d4fcf25b86872852e948666856a84c46554e7f7b9b06cd",
+  "supportersByHash": {
+    "u769798356_632225924": {
+      "tierId": "tide_keeper",
+      "tierRank": 2,
+      "active": true,
+      "status": "active",
+      "expiresAt": "2027-01-13T00:00:00Z",
+      "graceUntil": null,
+      "flags": [],
+      "displayStyleId": "keeper_gold",
+      "boardVisible": false,
+      "supporterEffectsEnabled": true,
+      "oneTimeThanksActive": false,
+      "oneTimeThanksUntil": null,
+      "oneTimeThanksUntilUnixSeconds": null
+    }
+  }
 }
